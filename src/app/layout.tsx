@@ -7,6 +7,7 @@ import {
   Tiro_Devanagari_Hindi,
   Geist,
 } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "../styles/globals.css";
 
 // Warisan Edition fonts. Loading via next/font avoids the runtime <link> the
@@ -89,7 +90,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ms" className={fontClasses}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   );
 }
