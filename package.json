@@ -16,6 +16,7 @@
     "@remotion/zod-types": "4.0.454",
     "@supabase/ssr": "^0.10.2",
     "@supabase/supabase-js": "^2.38.0",
+    "@vercel/analytics": "^2.0.1",
     "clsx": "^2.0.0",
     "gsap": "^3.12.2",
     "nanoid": "^5.1.11",
